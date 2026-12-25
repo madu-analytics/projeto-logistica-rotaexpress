@@ -1,10 +1,10 @@
-# 🚚 RotaExpress | Monitoramento de Entregas e Fretes (Power BI)
+# RotaExpress | Monitoramento de Entregas e Fretes (Power BI)
 
 Dashboard interativo desenvolvido no **Power BI** para analisar a performance de entregas, custos de frete e ocorrências logísticas da **RotaExpress** (cenário simulado de uma distribuidora de eletrônicos em São Paulo).
 
 ---
 
-## 🎯 Problema de Negócio
+## Problema de Negócio
 
 Nos últimos 6 meses, a diretoria da RotaExpress levantou duas preocupações principais:
 1. **Aumento no custo de frete**, sem visibilidade clara de qual região ou parceiro estava pressionando o orçamento.
@@ -14,7 +14,7 @@ Este projeto transforma duas bases brutas em Excel em um painel executivo focado
 
 ---
 
-## 📂 Estrutura do Repositório
+## Estrutura do Repositório
 
 * `dados_rotaexpress.xlsx` — Base de dados fictícia com as abas `fEntregas` (300 pedidos) e `dTransportadoras` (4 transportadoras).
 * `dashboard_rotaexpress.pbix` — Arquivo completo do projeto no Power BI Desktop.
@@ -22,7 +22,7 @@ Este projeto transforma duas bases brutas em Excel em um painel executivo focado
 
 ---
 
-## 🛠️ Etapas do Projeto
+## Etapas do Projeto
 
 ### 1. ETL e Limpeza (Power Query)
 * Importação das tabelas `fEntregas` e `dTransportadoras` a partir do Excel.
