@@ -48,5 +48,4 @@ OTD % =
 DIVIDE(
     CALCULATE(COUNTROWS(fEntregas), fEntregas[Status_Prazo] = "No Prazo"),
     CALCULATE(COUNTROWS(fEntregas), fEntregas[Status_Prazo] <> "Pendente/Extravio"),
-    0
-)
+    0)
