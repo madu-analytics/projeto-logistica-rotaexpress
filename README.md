@@ -39,13 +39,9 @@ Relacionamento **um para muitos (`1:*`)** com direção de filtro cruzado **Úni
 ### 3. Principais Medidas (DAX)
 ```dax
 Total Pedidos = COUNTROWS(fEntregas)
-
 Frete Total = SUM(fEntregas[Custo_Frete])
-
 % Frete s/ Receita = DIVIDE(SUM(fEntregas[Custo_Frete]), SUM(fEntregas[Valor_Pedido]), 0)
-
 OTD % = 
-DIVIDE(
-    CALCULATE(COUNTROWS(fEntregas), fEntregas[Status_Prazo] = "No Prazo"),
+DIVIDE(CALCULATE(COUNTROWS(fEntregas), fEntregas[Status_Prazo] = "No Prazo"),
     CALCULATE(COUNTROWS(fEntregas), fEntregas[Status_Prazo] <> "Pendente/Extravio"),
     0)
